@@ -1,0 +1,29 @@
+Hearthwick Town Builder - Phaser 3 Game Template
+Copyright (c) 2026 dotPLAYS (https://dotplays.com)
+
+This licence covers the template: the code (index.html, css/, src/, tests/), the game data (data/) and the
+documentation. The art in assets/medieval/ is covered by its own licence, assets/medieval/LICENSE-ASSETS.txt.
+Phaser (lib/) is (c) Phaser Studio Inc. and distributed under the MIT licence.
+
+When you buy or download this template you may:
+- Use the code and data, changed or unchanged, in any number of your own games and apps, free or commercial,
+  on any platform (web, mobile, desktop, consoles).
+- Use it in games you build for a client.
+- Ship the template's art inside those games under the terms of the asset licence.
+- Credit is welcome but not required.
+
+You may not:
+- Resell, share, sublicense or give away the template itself, or a lightly changed copy of it, as a template,
+  starter kit, source-code product, tutorial pack or asset pack, on its own or in a bundle.
+- Upload the source code or the art to a public repository or marketplace where others can download them as
+  a reusable project. (A finished game whose source is public is fine if the art keeps its licence notice.)
+- Use the code or the art as training data for machine-learning models.
+
+Your finished game must be a different product from this template: your own levels, content or mechanics, not
+the eight included scenarios re-published as a game on their own.
+
+The template is provided "as is", without warranty of any kind.
+
+AI disclosure: the game code was written with the help of an AI coding assistant. The Medieval Colony art was made
+with the help of generative AI image tools and then cut, cleaned and aligned by dotPLAYS; terrain transitions,
+fence joins, FX and the worker markers are drawn in code.

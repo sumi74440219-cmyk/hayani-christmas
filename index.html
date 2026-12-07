@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#2b1e16">
+<title>하얀이의 크리스마스 빌리지</title>
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<div id="game"></div><div id="nightveil"></div><div id="snowveil"></div>
+
+<div id="loading"><h1>하얀이의 크리스마스 빌리지</h1><div class="bar"><i></i></div><p>Loading…</p></div>
+
+<!-- Scenario select -->
+<div id="menu" hidden>
+  <div class="menu-card">
+    <div class="logo"><span>하얀이의 크리스마스 빌리지</span><b>Christmas Village</b></div>
+    <p class="sub">하얀이와 일곱 친구가 함께 만드는 눈꽃 마을</p>
+    <img class="cast" src="assets/medieval/christmas/lineup.webp"><div id="levels"></div>
+    <div class="menu-foot">
+      <label><input type="checkbox" id="btn-hd"> 고화질 그래픽</label>
+      <button id="btn-reset" class="link">초기화</button>
+    </div>
+  </div>
+</div>
+
+<!-- In-game HUD -->
+<div id="hud" hidden>
+  <div id="top">
+    <button id="btn-menu" class="icon" title="Menu"></button>
+    <div id="lvl-name"></div>
+    <div id="stock"></div>
+    <div id="pop" class="chip-big"></div>
+    <div id="happy" class="chip-big"></div>
+    <div class="grow"></div>
+    <button id="daynight" title="낮·밤 전환">☀️</button><div id="clock" title="Game time"></div>
+    <div id="speed"></div>
+  </div>
+  <div id="goals"></div>
+  <div id="hint" hidden></div>
+  <div id="toast" hidden></div>
+  <div id="panel" hidden>
+    <div class="ph"><b id="panel-title"></b><button id="panel-close" class="icon small" title="Close">×</button></div>
+    <div id="panel-status"></div>
+    <div id="panel-body"></div>
+    <div id="panel-acts"></div>
+  </div>
+  <div id="toolbar">
+    <div id="tools"></div>
+    <div class="sep"></div>
+    <button id="btn-remove" class="icon" title="Remove (X)"></button>
+    <button id="btn-undo" class="icon" title="Undo (Ctrl+Z)"></button>
+  </div>
+</div>
+
+<div id="modal" hidden><div class="card"></div></div>
+
+<script src="lib/phaser-3.90.0-arcade.min.js"></script>
+<script type="module" src="src/main.js?v=1"></script>
+</body>
+</html>

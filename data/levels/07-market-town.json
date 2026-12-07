@@ -1,0 +1,66 @@
+{
+  "id": "market-town",
+  "name": "Market Town",
+  "brief": "Traders are coming. Grow to 45 people, run two market stalls and fill the treasury with 300 gold.",
+  "size": [26, 20],
+  "ground": [
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggggggggggggggggggggggg",
+    "gggggcccccccccccccccccgggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggdgggggggggggg",
+    "gggggggggggggggggggggggggg"
+  ],
+  "nature": [
+    "TPPP.P.PPTBB...TTPTTT.PT.T",
+    "TTTT...TPPPPB.PT..BP.B.T..",
+    "PT.T.PP..T..B.PP..P...TPT.",
+    "PP.T..T..P.T.PTP.T...P.T.T",
+    ".P.T......................",
+    "..PPP.....................",
+    "T...B.....................",
+    "PPPPB.....................",
+    "P.TBB.....................",
+    "..P.P.....................",
+    "P.B.P.....................",
+    ".P.B......................",
+    "B.P......................O",
+    "B.....................O...",
+    ".BPB..................R..R",
+    ".P...................OO...",
+    "P..P....................O.",
+    "....P....................R",
+    "PPP.....................OO",
+    "..PPT................R...."
+  ],
+  "objects": [
+    {"type": "hall", "x": 11, "y": 7}
+  ],
+  "tools": ["road", "paved", "fence", "gate", "cottage", "townhouse", "woodcutter", "quarry", "farm", "granary", "log_pile", "stone_pile", "well", "market", "bench", "lantern", "flowerbed", "signpost"],
+  "start": {"wood": 150, "stone": 60, "gold": 60, "food": 80},
+  "goals": [
+    {"type": "population", "count": 45},
+    {"type": "built", "building": "market", "count": 2},
+    {"type": "resource", "res": "gold", "count": 300}
+  ],
+  "stars": [960, 1500],
+  "tips": [
+    "Taxes = people \u00d7 happiness. A happier town pays more.",
+    "Each staffed market stall adds 10 gold a minute.",
+    "Gold is never capped; wood, stone and food are."
+  ]
+}

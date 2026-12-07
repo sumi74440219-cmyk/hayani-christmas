@@ -1,0 +1,395 @@
+{
+ "anchor": "every ground tile: top-left at (cell west x, cell north y); 2:1 diamond, hard edges",
+ "wang": {
+  "type": "corner",
+  "pairs": [
+   [
+    "grass",
+    "dirt"
+   ],
+   [
+    "grass",
+    "cobble"
+   ],
+   [
+    "grass",
+    "sand"
+   ],
+   [
+    "grass",
+    "field"
+   ],
+   [
+    "grass",
+    "water"
+   ],
+   [
+    "sand",
+    "water"
+   ]
+  ],
+  "name": "at_<base>_<over>_<corners that are over, in n e s w order>"
+ },
+ "tiles": {
+  "grass": {
+   "128": "tiles/@128/grass.png",
+   "256": "tiles/@256/grass.png"
+  },
+  "dirt": {
+   "128": "tiles/@128/dirt.png",
+   "256": "tiles/@256/dirt.png"
+  },
+  "cobble": {
+   "128": "tiles/@128/cobble.png",
+   "256": "tiles/@256/cobble.png"
+  },
+  "water": {
+   "128": "tiles/@128/water.png",
+   "256": "tiles/@256/water.png"
+  },
+  "sand": {
+   "128": "tiles/@128/sand.png",
+   "256": "tiles/@256/sand.png"
+  },
+  "field": {
+   "128": "tiles/@128/field.png",
+   "256": "tiles/@256/field.png"
+  },
+  "at_grass_dirt_n": {
+   "128": "tiles/@128/at_grass_dirt_n.png",
+   "256": "tiles/@256/at_grass_dirt_n.png"
+  },
+  "at_grass_dirt_e": {
+   "128": "tiles/@128/at_grass_dirt_e.png",
+   "256": "tiles/@256/at_grass_dirt_e.png"
+  },
+  "at_grass_dirt_ne": {
+   "128": "tiles/@128/at_grass_dirt_ne.png",
+   "256": "tiles/@256/at_grass_dirt_ne.png"
+  },
+  "at_grass_dirt_s": {
+   "128": "tiles/@128/at_grass_dirt_s.png",
+   "256": "tiles/@256/at_grass_dirt_s.png"
+  },
+  "at_grass_dirt_ns": {
+   "128": "tiles/@128/at_grass_dirt_ns.png",
+   "256": "tiles/@256/at_grass_dirt_ns.png"
+  },
+  "at_grass_dirt_es": {
+   "128": "tiles/@128/at_grass_dirt_es.png",
+   "256": "tiles/@256/at_grass_dirt_es.png"
+  },
+  "at_grass_dirt_nes": {
+   "128": "tiles/@128/at_grass_dirt_nes.png",
+   "256": "tiles/@256/at_grass_dirt_nes.png"
+  },
+  "at_grass_dirt_w": {
+   "128": "tiles/@128/at_grass_dirt_w.png",
+   "256": "tiles/@256/at_grass_dirt_w.png"
+  },
+  "at_grass_dirt_nw": {
+   "128": "tiles/@128/at_grass_dirt_nw.png",
+   "256": "tiles/@256/at_grass_dirt_nw.png"
+  },
+  "at_grass_dirt_ew": {
+   "128": "tiles/@128/at_grass_dirt_ew.png",
+   "256": "tiles/@256/at_grass_dirt_ew.png"
+  },
+  "at_grass_dirt_new": {
+   "128": "tiles/@128/at_grass_dirt_new.png",
+   "256": "tiles/@256/at_grass_dirt_new.png"
+  },
+  "at_grass_dirt_sw": {
+   "128": "tiles/@128/at_grass_dirt_sw.png",
+   "256": "tiles/@256/at_grass_dirt_sw.png"
+  },
+  "at_grass_dirt_nsw": {
+   "128": "tiles/@128/at_grass_dirt_nsw.png",
+   "256": "tiles/@256/at_grass_dirt_nsw.png"
+  },
+  "at_grass_dirt_esw": {
+   "128": "tiles/@128/at_grass_dirt_esw.png",
+   "256": "tiles/@256/at_grass_dirt_esw.png"
+  },
+  "at_grass_cobble_n": {
+   "128": "tiles/@128/at_grass_cobble_n.png",
+   "256": "tiles/@256/at_grass_cobble_n.png"
+  },
+  "at_grass_cobble_e": {
+   "128": "tiles/@128/at_grass_cobble_e.png",
+   "256": "tiles/@256/at_grass_cobble_e.png"
+  },
+  "at_grass_cobble_ne": {
+   "128": "tiles/@128/at_grass_cobble_ne.png",
+   "256": "tiles/@256/at_grass_cobble_ne.png"
+  },
+  "at_grass_cobble_s": {
+   "128": "tiles/@128/at_grass_cobble_s.png",
+   "256": "tiles/@256/at_grass_cobble_s.png"
+  },
+  "at_grass_cobble_ns": {
+   "128": "tiles/@128/at_grass_cobble_ns.png",
+   "256": "tiles/@256/at_grass_cobble_ns.png"
+  },
+  "at_grass_cobble_es": {
+   "128": "tiles/@128/at_grass_cobble_es.png",
+   "256": "tiles/@256/at_grass_cobble_es.png"
+  },
+  "at_grass_cobble_nes": {
+   "128": "tiles/@128/at_grass_cobble_nes.png",
+   "256": "tiles/@256/at_grass_cobble_nes.png"
+  },
+  "at_grass_cobble_w": {
+   "128": "tiles/@128/at_grass_cobble_w.png",
+   "256": "tiles/@256/at_grass_cobble_w.png"
+  },
+  "at_grass_cobble_nw": {
+   "128": "tiles/@128/at_grass_cobble_nw.png",
+   "256": "tiles/@256/at_grass_cobble_nw.png"
+  },
+  "at_grass_cobble_ew": {
+   "128": "tiles/@128/at_grass_cobble_ew.png",
+   "256": "tiles/@256/at_grass_cobble_ew.png"
+  },
+  "at_grass_cobble_new": {
+   "128": "tiles/@128/at_grass_cobble_new.png",
+   "256": "tiles/@256/at_grass_cobble_new.png"
+  },
+  "at_grass_cobble_sw": {
+   "128": "tiles/@128/at_grass_cobble_sw.png",
+   "256": "tiles/@256/at_grass_cobble_sw.png"
+  },
+  "at_grass_cobble_nsw": {
+   "128": "tiles/@128/at_grass_cobble_nsw.png",
+   "256": "tiles/@256/at_grass_cobble_nsw.png"
+  },
+  "at_grass_cobble_esw": {
+   "128": "tiles/@128/at_grass_cobble_esw.png",
+   "256": "tiles/@256/at_grass_cobble_esw.png"
+  },
+  "at_grass_sand_n": {
+   "128": "tiles/@128/at_grass_sand_n.png",
+   "256": "tiles/@256/at_grass_sand_n.png"
+  },
+  "at_grass_sand_e": {
+   "128": "tiles/@128/at_grass_sand_e.png",
+   "256": "tiles/@256/at_grass_sand_e.png"
+  },
+  "at_grass_sand_ne": {
+   "128": "tiles/@128/at_grass_sand_ne.png",
+   "256": "tiles/@256/at_grass_sand_ne.png"
+  },
+  "at_grass_sand_s": {
+   "128": "tiles/@128/at_grass_sand_s.png",
+   "256": "tiles/@256/at_grass_sand_s.png"
+  },
+  "at_grass_sand_ns": {
+   "128": "tiles/@128/at_grass_sand_ns.png",
+   "256": "tiles/@256/at_grass_sand_ns.png"
+  },
+  "at_grass_sand_es": {
+   "128": "tiles/@128/at_grass_sand_es.png",
+   "256": "tiles/@256/at_grass_sand_es.png"
+  },
+  "at_grass_sand_nes": {
+   "128": "tiles/@128/at_grass_sand_nes.png",
+   "256": "tiles/@256/at_grass_sand_nes.png"
+  },
+  "at_grass_sand_w": {
+   "128": "tiles/@128/at_grass_sand_w.png",
+   "256": "tiles/@256/at_grass_sand_w.png"
+  },
+  "at_grass_sand_nw": {
+   "128": "tiles/@128/at_grass_sand_nw.png",
+   "256": "tiles/@256/at_grass_sand_nw.png"
+  },
+  "at_grass_sand_ew": {
+   "128": "tiles/@128/at_grass_sand_ew.png",
+   "256": "tiles/@256/at_grass_sand_ew.png"
+  },
+  "at_grass_sand_new": {
+   "128": "tiles/@128/at_grass_sand_new.png",
+   "256": "tiles/@256/at_grass_sand_new.png"
+  },
+  "at_grass_sand_sw": {
+   "128": "tiles/@128/at_grass_sand_sw.png",
+   "256": "tiles/@256/at_grass_sand_sw.png"
+  },
+  "at_grass_sand_nsw": {
+   "128": "tiles/@128/at_grass_sand_nsw.png",
+   "256": "tiles/@256/at_grass_sand_nsw.png"
+  },
+  "at_grass_sand_esw": {
+   "128": "tiles/@128/at_grass_sand_esw.png",
+   "256": "tiles/@256/at_grass_sand_esw.png"
+  },
+  "at_grass_field_n": {
+   "128": "tiles/@128/at_grass_field_n.png",
+   "256": "tiles/@256/at_grass_field_n.png"
+  },
+  "at_grass_field_e": {
+   "128": "tiles/@128/at_grass_field_e.png",
+   "256": "tiles/@256/at_grass_field_e.png"
+  },
+  "at_grass_field_ne": {
+   "128": "tiles/@128/at_grass_field_ne.png",
+   "256": "tiles/@256/at_grass_field_ne.png"
+  },
+  "at_grass_field_s": {
+   "128": "tiles/@128/at_grass_field_s.png",
+   "256": "tiles/@256/at_grass_field_s.png"
+  },
+  "at_grass_field_ns": {
+   "128": "tiles/@128/at_grass_field_ns.png",
+   "256": "tiles/@256/at_grass_field_ns.png"
+  },
+  "at_grass_field_es": {
+   "128": "tiles/@128/at_grass_field_es.png",
+   "256": "tiles/@256/at_grass_field_es.png"
+  },
+  "at_grass_field_nes": {
+   "128": "tiles/@128/at_grass_field_nes.png",
+   "256": "tiles/@256/at_grass_field_nes.png"
+  },
+  "at_grass_field_w": {
+   "128": "tiles/@128/at_grass_field_w.png",
+   "256": "tiles/@256/at_grass_field_w.png"
+  },
+  "at_grass_field_nw": {
+   "128": "tiles/@128/at_grass_field_nw.png",
+   "256": "tiles/@256/at_grass_field_nw.png"
+  },
+  "at_grass_field_ew": {
+   "128": "tiles/@128/at_grass_field_ew.png",
+   "256": "tiles/@256/at_grass_field_ew.png"
+  },
+  "at_grass_field_new": {
+   "128": "tiles/@128/at_grass_field_new.png",
+   "256": "tiles/@256/at_grass_field_new.png"
+  },
+  "at_grass_field_sw": {
+   "128": "tiles/@128/at_grass_field_sw.png",
+   "256": "tiles/@256/at_grass_field_sw.png"
+  },
+  "at_grass_field_nsw": {
+   "128": "tiles/@128/at_grass_field_nsw.png",
+   "256": "tiles/@256/at_grass_field_nsw.png"
+  },
+  "at_grass_field_esw": {
+   "128": "tiles/@128/at_grass_field_esw.png",
+   "256": "tiles/@256/at_grass_field_esw.png"
+  },
+  "at_grass_water_n": {
+   "128": "tiles/@128/at_grass_water_n.png",
+   "256": "tiles/@256/at_grass_water_n.png"
+  },
+  "at_grass_water_e": {
+   "128": "tiles/@128/at_grass_water_e.png",
+   "256": "tiles/@256/at_grass_water_e.png"
+  },
+  "at_grass_water_ne": {
+   "128": "tiles/@128/at_grass_water_ne.png",
+   "256": "tiles/@256/at_grass_water_ne.png"
+  },
+  "at_grass_water_s": {
+   "128": "tiles/@128/at_grass_water_s.png",
+   "256": "tiles/@256/at_grass_water_s.png"
+  },
+  "at_grass_water_ns": {
+   "128": "tiles/@128/at_grass_water_ns.png",
+   "256": "tiles/@256/at_grass_water_ns.png"
+  },
+  "at_grass_water_es": {
+   "128": "tiles/@128/at_grass_water_es.png",
+   "256": "tiles/@256/at_grass_water_es.png"
+  },
+  "at_grass_water_nes": {
+   "128": "tiles/@128/at_grass_water_nes.png",
+   "256": "tiles/@256/at_grass_water_nes.png"
+  },
+  "at_grass_water_w": {
+   "128": "tiles/@128/at_grass_water_w.png",
+   "256": "tiles/@256/at_grass_water_w.png"
+  },
+  "at_grass_water_nw": {
+   "128": "tiles/@128/at_grass_water_nw.png",
+   "256": "tiles/@256/at_grass_water_nw.png"
+  },
+  "at_grass_water_ew": {
+   "128": "tiles/@128/at_grass_water_ew.png",
+   "256": "tiles/@256/at_grass_water_ew.png"
+  },
+  "at_grass_water_new": {
+   "128": "tiles/@128/at_grass_water_new.png",
+   "256": "tiles/@256/at_grass_water_new.png"
+  },
+  "at_grass_water_sw": {
+   "128": "tiles/@128/at_grass_water_sw.png",
+   "256": "tiles/@256/at_grass_water_sw.png"
+  },
+  "at_grass_water_nsw": {
+   "128": "tiles/@128/at_grass_water_nsw.png",
+   "256": "tiles/@256/at_grass_water_nsw.png"
+  },
+  "at_grass_water_esw": {
+   "128": "tiles/@128/at_grass_water_esw.png",
+   "256": "tiles/@256/at_grass_water_esw.png"
+  },
+  "at_sand_water_n": {
+   "128": "tiles/@128/at_sand_water_n.png",
+   "256": "tiles/@256/at_sand_water_n.png"
+  },
+  "at_sand_water_e": {
+   "128": "tiles/@128/at_sand_water_e.png",
+   "256": "tiles/@256/at_sand_water_e.png"
+  },
+  "at_sand_water_ne": {
+   "128": "tiles/@128/at_sand_water_ne.png",
+   "256": "tiles/@256/at_sand_water_ne.png"
+  },
+  "at_sand_water_s": {
+   "128": "tiles/@128/at_sand_water_s.png",
+   "256": "tiles/@256/at_sand_water_s.png"
+  },
+  "at_sand_water_ns": {
+   "128": "tiles/@128/at_sand_water_ns.png",
+   "256": "tiles/@256/at_sand_water_ns.png"
+  },
+  "at_sand_water_es": {
+   "128": "tiles/@128/at_sand_water_es.png",
+   "256": "tiles/@256/at_sand_water_es.png"
+  },
+  "at_sand_water_nes": {
+   "128": "tiles/@128/at_sand_water_nes.png",
+   "256": "tiles/@256/at_sand_water_nes.png"
+  },
+  "at_sand_water_w": {
+   "128": "tiles/@128/at_sand_water_w.png",
+   "256": "tiles/@256/at_sand_water_w.png"
+  },
+  "at_sand_water_nw": {
+   "128": "tiles/@128/at_sand_water_nw.png",
+   "256": "tiles/@256/at_sand_water_nw.png"
+  },
+  "at_sand_water_ew": {
+   "128": "tiles/@128/at_sand_water_ew.png",
+   "256": "tiles/@256/at_sand_water_ew.png"
+  },
+  "at_sand_water_new": {
+   "128": "tiles/@128/at_sand_water_new.png",
+   "256": "tiles/@256/at_sand_water_new.png"
+  },
+  "at_sand_water_sw": {
+   "128": "tiles/@128/at_sand_water_sw.png",
+   "256": "tiles/@256/at_sand_water_sw.png"
+  },
+  "at_sand_water_nsw": {
+   "128": "tiles/@128/at_sand_water_nsw.png",
+   "256": "tiles/@256/at_sand_water_nsw.png"
+  },
+  "at_sand_water_esw": {
+   "128": "tiles/@128/at_sand_water_esw.png",
+   "256": "tiles/@256/at_sand_water_esw.png"
+  }
+ }
+}

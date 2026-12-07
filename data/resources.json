@@ -1,0 +1,7 @@
+{
+  "_doc": "The town's stock. icon = key in assets/medieval/data/icons.json. capped: storage limits it (gold is not capped). Order = order in the top bar.",
+  "wood":  { "name": "Wood",  "icon": "wood",  "capped": true },
+  "stone": { "name": "Stone", "icon": "stone", "capped": true },
+  "food":  { "name": "Food",  "icon": "wheat", "capped": true },
+  "gold":  { "name": "Gold",  "icon": "gold",  "capped": false }
+}

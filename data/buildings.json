@@ -1,0 +1,834 @@
+{
+  "_doc": "Everything that can stand on the map. kind picks the behaviour (src/sim). cost: wood/stone/gold paid when placed. buildTime: seconds of builder work, split into 3 visible stages. stages: 3 lists of sprite layers (a layer is a sprite name, or { s, at: [dx, dy] } to put a smaller sprite on another cell of the footprint, or { fill: res, s: [small, medium, full] } / { grow: [stage1, stage2, stage3] } for layers that follow the stock or the crop). Sprite names are keys in assets/medieval/data/sprites.json. size = footprint [w, h] in cells. road: false = works without a road to the town hall.",
+  "road": {
+    "name": "Dirt road",
+    "kind": "road",
+    "group": "roads",
+    "ground": "d",
+    "cost": {
+      "gold": 1
+    },
+    "hotkey": "1",
+    "help": "Drag to lay a road. Buildings only get built and staffed when a road links them to the town hall."
+  },
+  "paved": {
+    "name": "Paved road",
+    "kind": "road",
+    "group": "roads",
+    "ground": "c",
+    "cost": {
+      "stone": 2
+    },
+    "hotkey": "2",
+    "help": "A road that also makes the houses it touches 5% happier."
+  },
+  "fence": {
+    "name": "Fence",
+    "kind": "fence",
+    "group": "roads",
+    "cost": {
+      "wood": 1
+    },
+    "hotkey": "3",
+    "road": false,
+    "help": "Drag to build. Pieces join up by themselves: corners, T-junctions, crossings."
+  },
+  "gate": {
+    "name": "Gate",
+    "kind": "fence",
+    "group": "roads",
+    "gate": true,
+    "cost": {
+      "wood": 3
+    },
+    "road": false,
+    "help": "Put it in a fence line."
+  },
+  "hall": {
+    "name": "크리스마스 마을회관",
+    "kind": "hall",
+    "group": "homes",
+    "size": [
+      4,
+      3
+    ],
+    "max": 1,
+    "hotkey": "4",
+    "cost": {
+      "wood": 40,
+      "stone": 20
+    },
+    "buildTime": 40,
+    "road": false,
+    "storage": {
+      "wood": 100,
+      "stone": 100,
+      "food": 100
+    },
+    "help": "The heart of the town: roads start here, builders live here, taxes are paid here. Only one.",
+    "stages": [
+      [
+        "xmas_hall"
+      ],
+      [
+        "xmas_hall"
+      ],
+      [
+        "xmas_hall"
+      ]
+    ]
+  },
+  "cottage": {
+    "name": "눈꽃 오두막",
+    "kind": "house",
+    "group": "homes",
+    "size": [
+      2,
+      2
+    ],
+    "hotkey": "5",
+    "cost": {
+      "wood": 20,
+      "gold": 5
+    },
+    "buildTime": 20,
+    "housing": 6,
+    "help": "Home for 6. People move in while the town has food and they are happy enough.",
+    "stages": [
+      [
+        "xmas_cottage"
+      ],
+      [
+        "xmas_cottage"
+      ],
+      [
+        "xmas_cottage"
+      ]
+    ]
+  },
+  "townhouse": {
+    "name": "겨울 주택",
+    "kind": "house",
+    "group": "homes",
+    "size": [
+      2,
+      2
+    ],
+    "hotkey": "6",
+    "cost": {
+      "wood": 30,
+      "stone": 25,
+      "gold": 20
+    },
+    "buildTime": 35,
+    "housing": 12,
+    "unlock": {
+      "population": 20
+    },
+    "help": "Stone-and-timber home for 12. Unlocks at 20 people.",
+    "stages": [
+      [
+        "xmas_townhouse"
+      ],
+      [
+        "xmas_townhouse"
+      ],
+      [
+        "xmas_townhouse"
+      ]
+    ]
+  },
+  "woodcutter": {
+    "name": "Woodcutter",
+    "kind": "gatherer",
+    "group": "work",
+    "size": [
+      3,
+      2
+    ],
+    "hotkey": "7",
+    "cost": {
+      "wood": 10,
+      "gold": 10
+    },
+    "buildTime": 15,
+    "workers": 2,
+    "gather": "wood",
+    "radius": 5,
+    "carry": 5,
+    "workTime": 5,
+    "help": "2 workers fell trees within 5 cells and carry the wood home. Trees grow back from their stumps.",
+    "stages": [
+      [
+        "house_stage1",
+        {
+          "s": "logs_small",
+          "at": [
+            2,
+            1
+          ]
+        }
+      ],
+      [
+        "house_stage2",
+        {
+          "s": "logs_medium",
+          "at": [
+            2,
+            1
+          ]
+        }
+      ],
+      [
+        "house_foundation",
+        "house_walls",
+        "house_roof_slate",
+        {
+          "s": "stump",
+          "at": [
+            2,
+            0
+          ]
+        },
+        {
+          "s": "logs_full",
+          "at": [
+            2,
+            1
+          ]
+        }
+      ]
+    ]
+  },
+  "quarry": {
+    "name": "Quarry",
+    "kind": "gatherer",
+    "group": "work",
+    "size": [
+      2,
+      2
+    ],
+    "hotkey": "8",
+    "cost": {
+      "wood": 25,
+      "gold": 10
+    },
+    "buildTime": 20,
+    "workers": 2,
+    "gather": "stone",
+    "radius": 5,
+    "carry": 4,
+    "workTime": 7,
+    "nuisance": -10,
+    "nuisanceRadius": 3,
+    "help": "2 workers break rocks within 5 cells. Noisy: houses within 3 cells are 10% less happy. Rocks don't come back.",
+    "stages": [
+      [
+        {
+          "s": "planks_small",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "s": "stone_small",
+          "at": [
+            1,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "s": "planks_medium",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "s": "stone_medium",
+          "at": [
+            1,
+            1
+          ]
+        },
+        {
+          "s": "wheelbarrow",
+          "at": [
+            0,
+            1
+          ]
+        }
+      ],
+      [
+        {
+          "s": "crates",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "s": "stone_full",
+          "at": [
+            1,
+            0
+          ]
+        },
+        {
+          "s": "wheelbarrow",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "s": "stone_medium",
+          "at": [
+            1,
+            1
+          ]
+        }
+      ]
+    ]
+  },
+  "farm": {
+    "name": "Wheat farm",
+    "kind": "farm",
+    "group": "work",
+    "size": [
+      3,
+      3
+    ],
+    "ground": "f",
+    "hotkey": "9",
+    "cost": {
+      "wood": 15,
+      "gold": 10
+    },
+    "buildTime": 18,
+    "workers": 2,
+    "growTime": 40,
+    "yield": 16,
+    "help": "2 farmers grow wheat on a 3×3 field: 16 food every 40 s. Everyone eats.",
+    "stages": [
+      [
+        {
+          "s": "sacks_small",
+          "at": [
+            2,
+            2
+          ]
+        }
+      ],
+      [
+        {
+          "s": "wheat_crop_1",
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "s": "wheat_crop_1",
+          "at": [
+            1,
+            0
+          ]
+        },
+        {
+          "s": "wheat_crop_1",
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "s": "hay_bale",
+          "at": [
+            2,
+            2
+          ]
+        }
+      ],
+      [
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            0,
+            0
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            1,
+            0
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            2,
+            0
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            0,
+            1
+          ]
+        },
+        {
+          "s": "scarecrow",
+          "at": [
+            1,
+            1
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            2,
+            1
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            0,
+            2
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            1,
+            2
+          ]
+        },
+        {
+          "grow": [
+            "wheat_crop_1",
+            "wheat_crop_2",
+            "wheat_crop_3"
+          ],
+          "at": [
+            2,
+            2
+          ]
+        }
+      ]
+    ]
+  },
+  "log_pile": {
+    "name": "Log store",
+    "kind": "storage",
+    "group": "storage",
+    "size": [
+      1,
+      1
+    ],
+    "cost": {
+      "wood": 10
+    },
+    "buildTime": 5,
+    "storage": {
+      "wood": 60
+    },
+    "help": "Stores 60 more wood. The pile shows how full your stock is.",
+    "stages": [
+      [
+        "planks_small"
+      ],
+      [
+        "logs_small"
+      ],
+      [
+        {
+          "fill": "wood",
+          "s": [
+            "logs_small",
+            "logs_medium",
+            "logs_full"
+          ]
+        }
+      ]
+    ]
+  },
+  "stone_pile": {
+    "name": "Stone yard",
+    "kind": "storage",
+    "group": "storage",
+    "size": [
+      1,
+      1
+    ],
+    "cost": {
+      "wood": 10
+    },
+    "buildTime": 5,
+    "storage": {
+      "stone": 60
+    },
+    "help": "Stores 60 more stone.",
+    "stages": [
+      [
+        "planks_small"
+      ],
+      [
+        "stone_small"
+      ],
+      [
+        {
+          "fill": "stone",
+          "s": [
+            "stone_small",
+            "stone_medium",
+            "stone_full"
+          ]
+        }
+      ]
+    ]
+  },
+  "granary": {
+    "name": "Grain store",
+    "kind": "storage",
+    "group": "storage",
+    "size": [
+      1,
+      1
+    ],
+    "cost": {
+      "wood": 15
+    },
+    "buildTime": 6,
+    "storage": {
+      "food": 60
+    },
+    "help": "Stores 60 more food.",
+    "stages": [
+      [
+        "planks_small"
+      ],
+      [
+        "sacks_small"
+      ],
+      [
+        {
+          "fill": "food",
+          "s": [
+            "sacks_small",
+            "sacks_medium",
+            "sacks_full"
+          ]
+        }
+      ]
+    ]
+  },
+  "well": {
+    "name": "겨울 쉼터",
+    "kind": "amenity",
+    "group": "town",
+    "size": [
+      1,
+      1
+    ],
+    "road": false,
+    "cost": {
+      "stone": 10,
+      "gold": 5
+    },
+    "buildTime": 10,
+    "happiness": 10,
+    "radius": 4,
+    "help": "Houses within 4 cells are 10% happier.",
+    "stages": [
+      [
+        "xmas_well"
+      ],
+      [
+        "xmas_well"
+      ],
+      [
+        "xmas_well"
+      ]
+    ]
+  },
+  "market": {
+    "name": "크리스마스 베이커리",
+    "kind": "amenity",
+    "group": "town",
+    "size": [
+      2,
+      1
+    ],
+    "cost": {
+      "wood": 30,
+      "stone": 15,
+      "gold": 20
+    },
+    "buildTime": 25,
+    "unlock": {
+      "population": 15
+    },
+    "workers": 2,
+    "happiness": 15,
+    "radius": 6,
+    "goldPerMin": 10,
+    "help": "2 traders: +15% happiness for houses within 6 cells and 10 gold a minute. Unlocks at 15 people.",
+    "stages": [
+      [
+        "xmas_market"
+      ],
+      [
+        "xmas_market"
+      ],
+      [
+        "xmas_market"
+      ]
+    ]
+  },
+  "bench": {
+    "name": "눈사람",
+    "kind": "decor",
+    "group": "decor",
+    "size": [
+      1,
+      1
+    ],
+    "road": false,
+    "cost": {
+      "wood": 5,
+      "gold": 3
+    },
+    "buildTime": 0,
+    "happiness": 3,
+    "radius": 2,
+    "help": "+3% for houses within 2 cells. Decorations add up to 15%.",
+    "stages": [
+      [
+        "xmas_bench"
+      ],
+      [
+        "xmas_bench"
+      ],
+      [
+        "xmas_bench"
+      ]
+    ]
+  },
+  "lantern": {
+    "name": "Lantern",
+    "kind": "decor",
+    "group": "decor",
+    "size": [
+      1,
+      1
+    ],
+    "road": false,
+    "cost": {
+      "stone": 3,
+      "gold": 6
+    },
+    "buildTime": 0,
+    "happiness": 4,
+    "radius": 2,
+    "help": "+4% for houses within 2 cells.",
+    "stages": [
+      [
+        "lantern_post"
+      ]
+    ]
+  },
+  "flowerbed": {
+    "name": "크리스마스 트리",
+    "kind": "decor",
+    "group": "decor",
+    "size": [
+      1,
+      1
+    ],
+    "road": false,
+    "cost": {
+      "gold": 6
+    },
+    "buildTime": 0,
+    "happiness": 3,
+    "radius": 2,
+    "help": "+3% for houses within 2 cells.",
+    "stages": [
+      [
+        "xmas_flowerbed"
+      ],
+      [
+        "xmas_flowerbed"
+      ],
+      [
+        "xmas_flowerbed"
+      ]
+    ]
+  },
+  "signpost": {
+    "name": "선물 꾸러미",
+    "kind": "decor",
+    "group": "decor",
+    "size": [
+      1,
+      1
+    ],
+    "road": false,
+    "cost": {
+      "wood": 4
+    },
+    "buildTime": 0,
+    "happiness": 2,
+    "radius": 3,
+    "help": "+2% for houses within 3 cells.",
+    "stages": [
+      [
+        "xmas_signpost"
+      ],
+      [
+        "xmas_signpost"
+      ],
+      [
+        "xmas_signpost"
+      ]
+    ]
+  },
+  "oak": {
+    "name": "Oak",
+    "kind": "node",
+    "sprite": "oak",
+    "yield": {
+      "wood": 30
+    },
+    "regrow": 150,
+    "clear": {
+      "wood": 4
+    }
+  },
+  "pine": {
+    "name": "Pine",
+    "kind": "node",
+    "sprite": "pine",
+    "yield": {
+      "wood": 30
+    },
+    "regrow": 150,
+    "clear": {
+      "wood": 4
+    }
+  },
+  "birch": {
+    "name": "Birch",
+    "kind": "node",
+    "sprite": "birch",
+    "yield": {
+      "wood": 24
+    },
+    "regrow": 120,
+    "clear": {
+      "wood": 3
+    }
+  },
+  "apple_tree": {
+    "name": "Apple tree",
+    "kind": "node",
+    "sprite": "apple_tree",
+    "yield": {
+      "wood": 20
+    },
+    "regrow": 180,
+    "clear": {
+      "wood": 3,
+      "food": 4
+    }
+  },
+  "fallen_log": {
+    "name": "Fallen log",
+    "kind": "node",
+    "sprite": "log_fallen",
+    "yield": {
+      "wood": 10
+    },
+    "clear": {
+      "wood": 5
+    }
+  },
+  "boulder": {
+    "name": "Boulder",
+    "kind": "node",
+    "sprite": "boulder",
+    "yield": {
+      "stone": 60
+    },
+    "clear": {
+      "stone": 5
+    }
+  },
+  "rocks": {
+    "name": "Rocks",
+    "kind": "node",
+    "sprite": "rocks",
+    "yield": {
+      "stone": 25
+    },
+    "clear": {
+      "stone": 4
+    }
+  },
+  "_node_doc": "Nodes: yield = what gatherers can take in total; regrow = seconds until a used-up node is full again (it shows its stump meanwhile; omit = it disappears); clear = what the Remove tool gives instantly (the node is gone for good).",
+  "bush": {
+    "name": "Bush",
+    "kind": "scenery",
+    "sprite": "bush"
+  },
+  "flower_bush": {
+    "name": "Flowering bush",
+    "kind": "scenery",
+    "sprite": "bush_flower"
+  },
+  "flowers": {
+    "name": "Wild flowers",
+    "kind": "scenery",
+    "sprite": "flowers_red"
+  },
+  "grass_tufts": {
+    "name": "Tall grass",
+    "kind": "scenery",
+    "sprite": "grass_tufts"
+  }
+}

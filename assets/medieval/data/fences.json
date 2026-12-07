@@ -1,0 +1,21 @@
+{
+ "note": "key = neighbouring fence cells in n (grid y-1), e (x+1), s (y+1), w (x-1) order; a piece draws its own start post, the next piece covers the far end. gate_x / gate_y replace fence_x / fence_y. Fences run through tile centres; each arm reaches the midpoint of that tile edge.",
+ "pieces": {
+  "": "fence_post_c",
+  "e": "fence_end_e",
+  "w": "fence_end_w",
+  "ew": "fence_x",
+  "s": "fence_end_s",
+  "n": "fence_end_n",
+  "ns": "fence_y",
+  "es": "fence_corner_es",
+  "sw": "fence_corner_ws",
+  "ne": "fence_corner_en",
+  "nw": "fence_corner_wn",
+  "nes": "fence_t_nes",
+  "new": "fence_t_new",
+  "nsw": "fence_t_nsw",
+  "esw": "fence_t_esw",
+  "nesw": "fence_cross"
+ }
+}

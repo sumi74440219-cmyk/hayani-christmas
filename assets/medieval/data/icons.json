@@ -1,0 +1,124 @@
+{
+ "icons": {
+  "wood": {
+   "64": "icons/@64/wood.png",
+   "128": "icons/@128/wood.png",
+   "32": "icons/@32/wood.png"
+  },
+  "planks": {
+   "64": "icons/@64/planks.png",
+   "128": "icons/@128/planks.png",
+   "32": "icons/@32/planks.png"
+  },
+  "stone": {
+   "64": "icons/@64/stone.png",
+   "128": "icons/@128/stone.png",
+   "32": "icons/@32/stone.png"
+  },
+  "stone_brick": {
+   "64": "icons/@64/stone_brick.png",
+   "128": "icons/@128/stone_brick.png",
+   "32": "icons/@32/stone_brick.png"
+  },
+  "wheat": {
+   "64": "icons/@64/wheat.png",
+   "128": "icons/@128/wheat.png",
+   "32": "icons/@32/wheat.png"
+  },
+  "flour": {
+   "64": "icons/@64/flour.png",
+   "128": "icons/@128/flour.png",
+   "32": "icons/@32/flour.png"
+  },
+  "bread": {
+   "64": "icons/@64/bread.png",
+   "128": "icons/@128/bread.png",
+   "32": "icons/@32/bread.png"
+  },
+  "iron_ore": {
+   "64": "icons/@64/iron_ore.png",
+   "128": "icons/@128/iron_ore.png",
+   "32": "icons/@32/iron_ore.png"
+  },
+  "iron_ingot": {
+   "64": "icons/@64/iron_ingot.png",
+   "128": "icons/@128/iron_ingot.png",
+   "32": "icons/@32/iron_ingot.png"
+  },
+  "tools": {
+   "64": "icons/@64/tools.png",
+   "128": "icons/@128/tools.png",
+   "32": "icons/@32/tools.png"
+  },
+  "gold": {
+   "64": "icons/@64/gold.png",
+   "128": "icons/@128/gold.png",
+   "32": "icons/@32/gold.png"
+  },
+  "fish": {
+   "64": "icons/@64/fish.png",
+   "128": "icons/@128/fish.png",
+   "32": "icons/@32/fish.png"
+  },
+  "coal": {
+   "64": "icons/@64/coal.png",
+   "128": "icons/@128/coal.png",
+   "32": "icons/@32/coal.png"
+  },
+  "cloth": {
+   "64": "icons/@64/cloth.png",
+   "128": "icons/@128/cloth.png",
+   "32": "icons/@32/cloth.png"
+  },
+  "wool": {
+   "64": "icons/@64/wool.png",
+   "128": "icons/@128/wool.png",
+   "32": "icons/@32/wool.png"
+  },
+  "rope": {
+   "64": "icons/@64/rope.png",
+   "128": "icons/@128/rope.png",
+   "32": "icons/@32/rope.png"
+  },
+  "clay_pot": {
+   "64": "icons/@64/clay_pot.png",
+   "128": "icons/@128/clay_pot.png",
+   "32": "icons/@32/clay_pot.png"
+  },
+  "apples": {
+   "64": "icons/@64/apples.png",
+   "128": "icons/@128/apples.png",
+   "32": "icons/@32/apples.png"
+  },
+  "berries": {
+   "64": "icons/@64/berries.png",
+   "128": "icons/@128/berries.png",
+   "32": "icons/@32/berries.png"
+  },
+  "meat": {
+   "64": "icons/@64/meat.png",
+   "128": "icons/@128/meat.png",
+   "32": "icons/@32/meat.png"
+  },
+  "cheese": {
+   "64": "icons/@64/cheese.png",
+   "128": "icons/@128/cheese.png",
+   "32": "icons/@32/cheese.png"
+  },
+  "milk": {
+   "64": "icons/@64/milk.png",
+   "128": "icons/@128/milk.png",
+   "32": "icons/@32/milk.png"
+  },
+  "honey": {
+   "64": "icons/@64/honey.png",
+   "128": "icons/@128/honey.png",
+   "32": "icons/@32/honey.png"
+  },
+  "ale": {
+   "64": "icons/@64/ale.png",
+   "128": "icons/@128/ale.png",
+   "32": "icons/@32/ale.png"
+  }
+ }
+}

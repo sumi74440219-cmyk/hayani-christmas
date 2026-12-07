@@ -1,0 +1,65 @@
+{
+  "id": "riverside",
+  "name": "Riverside",
+  "brief": "The village sits on the east bank, but the best forest and fields are across the river. Bridge it with a road along the shallows, grow to 40 people and fence in your fields.",
+  "size": [24, 20],
+  "ground": [
+    "ggggggggswwwsggggggggggg",
+    "ggggggggswwwssgggggggggg",
+    "ggggggggswwwwsgggggggggg",
+    "ggggggggswwwwsgggggggggg",
+    "ggggggggswwwwsgggggggggg",
+    "ggggggggsswwwsgggggggggg",
+    "ggggggggsswwwsgggggggggg",
+    "ggggggggswwwwsgggggggggg",
+    "ggggggggswwwwsgggggggggg",
+    "gggggggsssssssdddddddddg",
+    "gggggggsssssssgggggggggg",
+    "gggggggswwwwsggggggggggg",
+    "gggggggswwwwsggggggggggg",
+    "gggggggswwwwssgggggggggg",
+    "gggggggswwwwwsgggggggggg",
+    "gggggggsswwwwsgggggggggg",
+    "ggggggggswwwwssggggggggg",
+    "ggggggggsswwwwsggggggggg",
+    "gggggggggswwwwsggggggggg",
+    "gggggggggswwwwsggggggggg"
+  ],
+  "nature": [
+    ".TB.PP................T.",
+    "..B............b..T..P.B",
+    "T.PPBT.........b..PT.PB.",
+    "T.P.TTB............B.P.P",
+    "bTB...Bh..........P..PPP",
+    "Bh.BTPT.................",
+    "TBT..P.................T",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "........................",
+    "................OPP...OO",
+    "................OhR...O.",
+    ".PBP.TT.........PP.b...P",
+    ".P.P..T............R..P.",
+    "TPPPP.P..........O..P...",
+    "P.T..T................RO",
+    "...PBB..........O..P.P.."
+  ],
+  "objects": [
+    {"type": "hall", "x": 16, "y": 6}
+  ],
+  "tools": ["road", "paved", "fence", "gate", "cottage", "townhouse", "woodcutter", "quarry", "farm", "granary", "log_pile", "stone_pile", "well", "bench", "flowerbed"],
+  "start": {"wood": 120, "stone": 30, "gold": 80, "food": 60},
+  "goals": [
+    {"type": "population", "count": 40},
+    {"type": "built", "building": "fence", "count": 12}
+  ],
+  "stars": [330, 540],
+  "tips": [
+    "Roads can be laid on sand, so the sandbanks are your way across the water.",
+    "Drag fences like roads. Corners, T-junctions and crossings pick themselves; drop a gate into a line.",
+    "Townhouses (12 people) unlock at 20 people and need stone."
+  ]
+}

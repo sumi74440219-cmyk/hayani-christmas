@@ -1,0 +1,61 @@
+{
+  "id": "daily-bread",
+  "name": "Daily Bread",
+  "brief": "Every villager eats. Plant wheat farms to feed a growing village of 30.",
+  "size": [22, 18],
+  "ground": [
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggdddddddddddddgggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggdgggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg"
+  ],
+  "nature": [
+    "PTB..PP.TT......BTPPTT",
+    "P.PT.T....PT...P.PPTB.",
+    "PPB....PTB...T.TTT.PPT",
+    "..................BTT.",
+    "..................TTP.",
+    ".................P...T",
+    "..................B.TB",
+    ".................PPP..",
+    "..................TTPP",
+    ".................P..P.",
+    ".................BTTTB",
+    "..................PBPP",
+    "t................TP..B",
+    ".................TT.BP",
+    "..................TTBP",
+    "....................BT",
+    ".................PPT.P",
+    "...........h......TP.T"
+  ],
+  "objects": [
+    {"type": "hall", "x": 5, "y": 5}
+  ],
+  "tools": ["road", "cottage", "woodcutter", "farm", "granary", "log_pile"],
+  "start": {"wood": 80, "stone": 0, "gold": 60, "food": 30},
+  "goals": [
+    {"type": "population", "count": 30},
+    {"type": "resource", "res": "food", "count": 60}
+  ],
+  "stars": [360, 600],
+  "tips": [
+    "A farm needs 2 farmers and gives 16 food every 40 s. One farm feeds about 30 people.",
+    "If the granary runs empty everyone is hungry: -30% happiness and nobody moves in.",
+    "Grain stores raise the food limit by 60."
+  ]
+}

@@ -1,0 +1,14 @@
+LICENCE — Winter & Christmas City
+
+You may:
+- Use these sprites in your own games and interactive projects,
+  commercial or non-commercial.
+- Modify the sprites (recolour, resize, edit) for use in your projects.
+
+You may not:
+- Resell, redistribute, or share the raw sprites, modified or not, as
+  a standalone asset pack or asset collection.
+- Claim the sprites as your own original artwork.
+
+No attribution is required, but a credit is always appreciated.
+The sprites are provided as-is, without warranty.

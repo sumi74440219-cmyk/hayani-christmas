@@ -1,0 +1,94 @@
+{
+ "fx": {
+  "smoke": {
+   "128": {
+    "frames": 12,
+    "frame_size": [
+     64,
+     96
+    ],
+    "fps": 10,
+    "loop": true,
+    "anchor": [
+     24.0,
+     93.0
+    ],
+    "file": "fx/@128/smoke_strip.png"
+   },
+   "256": {
+    "frames": 12,
+    "frame_size": [
+     128,
+     192
+    ],
+    "fps": 10,
+    "loop": true,
+    "anchor": [
+     48.0,
+     186.0
+    ],
+    "file": "fx/@256/smoke_strip.png"
+   }
+  },
+  "dust": {
+   "128": {
+    "frames": 8,
+    "frame_size": [
+     128,
+     88
+    ],
+    "fps": 14,
+    "loop": false,
+    "anchor": [
+     64.0,
+     68.0
+    ],
+    "file": "fx/@128/dust_strip.png"
+   },
+   "256": {
+    "frames": 8,
+    "frame_size": [
+     256,
+     176
+    ],
+    "fps": 14,
+    "loop": false,
+    "anchor": [
+     128.0,
+     136.0
+    ],
+    "file": "fx/@256/dust_strip.png"
+   }
+  },
+  "sparkle": {
+   "128": {
+    "frames": 10,
+    "frame_size": [
+     96,
+     96
+    ],
+    "fps": 14,
+    "loop": false,
+    "anchor": [
+     48.0,
+     81.0
+    ],
+    "file": "fx/@128/sparkle_strip.png"
+   },
+   "256": {
+    "frames": 10,
+    "frame_size": [
+     192,
+     192
+    ],
+    "fps": 14,
+    "loop": false,
+    "anchor": [
+     96.0,
+     162.0
+    ],
+    "file": "fx/@256/sparkle_strip.png"
+   }
+  }
+ }
+}

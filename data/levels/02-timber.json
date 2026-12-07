@@ -1,0 +1,57 @@
+{
+  "id": "timber",
+  "name": "Timber!",
+  "brief": "The hall needs wood for the winter. Build a woodcutter next to the forest: its two workers fell trees and carry the logs home.",
+  "size": [22, 16],
+  "ground": [
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "ggdddddddddddggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg"
+  ],
+  "nature": [
+    "..BT.BPTPB.T...PTBB.TP",
+    "TT..P..BP.TT.BBPPP..TT",
+    ".............T....T.TT",
+    ".............TPPTT..TT",
+    "..............TT..TTBT",
+    "..............T...TB.P",
+    ".............PTTP.TT.P",
+    ".............TP.PT.TP.",
+    ".............TPPTTTPTT",
+    "...............B..PTP.",
+    "..............P.TB.T.P",
+    "...................P.P",
+    "...............T.TP.BP",
+    ".............T..TBP.P.",
+    ".............P...TP..T",
+    "h............T......P."
+  ],
+  "objects": [
+    {"type": "hall", "x": 4, "y": 6}
+  ],
+  "tools": ["road", "cottage", "woodcutter", "log_pile"],
+  "start": {"wood": 50, "stone": 0, "gold": 60, "food": 60},
+  "goals": [
+    {"type": "resource", "res": "wood", "count": 200},
+    {"type": "population", "count": 12}
+  ],
+  "stars": [360, 600],
+  "tips": [
+    "Workers come from your houses: build cottages before the woodcutter, it needs 2 people.",
+    "A woodcutter reaches trees within 5 cells (the green area while placing it). Trees grow back from their stumps.",
+    "The hall and the yard hold 180 wood. A log store adds 60."
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "id": "happy-folk",
+  "name": "Happy Folk",
+  "brief": "A happy village grows faster and pays more taxes. Make 30 people at least 75% happy with wells, a market and decorations.",
+  "size": [22, 18],
+  "ground": [
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "ggggccccccccccccccgggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "gggggggggggggggggggggg",
+    "ggsssssssggggggggggggg",
+    "ssswwwwwssssggggssssss",
+    "wwwwsssswwwsssssswwwww",
+    "sssssggsssswwwwwwsssss",
+    "ggggggggggssssssssgggg"
+  ],
+  "nature": [
+    "..TT.TTBT.PPB.BPT.PPBT",
+    ".....TTPPT.PTT...PBB..",
+    ".PPTTTBT..TPT.T.TT.PPP",
+    "...TP..T.T...PTB.P.TP.",
+    "..B.................O.",
+    "PT.T..................",
+    "PP.P...............T..",
+    ".PB.................O.",
+    "T.....................",
+    "PT.B..............RTRO",
+    "..TP.................R",
+    "P..T................OR",
+    "..P.................O.",
+    "......................",
+    "......................",
+    "......................",
+    "......................",
+    "......................"
+  ],
+  "objects": [
+    {"type": "hall", "x": 9, "y": 6}
+  ],
+  "tools": ["road", "paved", "cottage", "woodcutter", "quarry", "farm", "granary", "well", "market", "bench", "lantern", "flowerbed", "signpost"],
+  "start": {"wood": 90, "stone": 40, "gold": 70, "food": 60},
+  "goals": [
+    {"type": "population", "count": 30},
+    {"type": "happiness", "value": 75}
+  ],
+  "stars": [300, 480],
+  "tips": [
+    "Tap a house to see its happiness: what helps, what hurts.",
+    "Each kind of amenity counts once per house; benches, lanterns and flowers add up to +15%.",
+    "Houses touching a paved road are 5% happier. The market unlocks at 15 people."
+  ]
+}

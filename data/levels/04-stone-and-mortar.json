@@ -1,0 +1,62 @@
+{
+  "id": "stone-and-mortar",
+  "name": "Stone and Mortar",
+  "brief": "Rocky hills lie east of town. Open a quarry, store the stone, and build wells for the families.",
+  "size": [24, 18],
+  "ground": [
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "ggggggggdddddddddddggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg",
+    "gggggggggggggggggggggggg"
+  ],
+  "nature": [
+    "TPTTTTPT.t.......O..RR..",
+    ".PB.TTBT.b...f..bRO.R.O.",
+    "TTP.T..P...............O",
+    "PT.T.T...........ROR...O",
+    "TP.T.TP.............O...",
+    "..T..................R.R",
+    ".TBPPTTB.........OO....O",
+    "P...T...............OR.O",
+    "T..PPB............R...OR",
+    "..TPP.P..............O.R",
+    "TPTT..T..........R.....R",
+    ".T.TT..............RR...",
+    ".TPTPTTT................",
+    ".T.PTP.P..........O....O",
+    "T.TTT.PP............R...",
+    "BT...............OO.....",
+    ".TT.TB..................",
+    ".BBTTBTT............OR.."
+  ],
+  "objects": [
+    {"type": "hall", "x": 11, "y": 6}
+  ],
+  "tools": ["road", "cottage", "woodcutter", "quarry", "farm", "stone_pile", "log_pile", "granary", "well"],
+  "start": {"wood": 110, "stone": 10, "gold": 70, "food": 60},
+  "goals": [
+    {"type": "resource", "res": "stone", "count": 150},
+    {"type": "built", "building": "well", "count": 2},
+    {"type": "population", "count": 24}
+  ],
+  "stars": [450, 720],
+  "tips": [
+    "Quarries are loud: houses within 3 cells lose 10% happiness. Keep them apart.",
+    "A well makes houses within 4 cells 10% happier. It needs no road.",
+    "Rocks are used up for good. Boulders hold 60 stone, small rocks 25."
+  ]
+}

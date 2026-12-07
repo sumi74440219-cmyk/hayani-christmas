@@ -1,0 +1,101 @@
+{
+  "_doc": "Global rules. Every key is read by src/core/data.js or src/sim/*. See README.md > Change the rules.",
+  "title": "하얀이의 크리스마스 빌리지",
+  "artRoot": "assets/medieval/",
+  "tileSize": 128,
+  "tickRate": 10,
+  "speeds": [
+    0,
+    1,
+    2,
+    4
+  ],
+  "refundRate": 0.5,
+  "undoLimit": 200,
+  "builders": 2,
+  "walkSpeed": 1.6,
+  "baseStorage": {
+    "_doc": "Storage before any storehouse is built (gold is never capped).",
+    "wood": 80,
+    "stone": 80,
+    "food": 60
+  },
+  "population": {
+    "_doc": "Per house, per minute of game time. moveIn is scaled by happiness/50, so a 75% happy house fills 1.5x faster.",
+    "moveInPerMin": 3,
+    "moveInHappiness": 30,
+    "leaveBelow": 20,
+    "leavePerMin": 4,
+    "foodPerPersonPerMin": 0.5,
+    "taxPerPersonPerMin": 0.8
+  },
+  "happiness": {
+    "_doc": "A house's happiness = base + amenities in range (each type counts once, decor adds up to decorCap) + pavedRoad if a paved road touches it + nuisance in range + hungry while the granary is empty. Clamped to 0-100.",
+    "base": 50,
+    "pavedRoad": 5,
+    "decorCap": 15,
+    "hungry": -30
+  },
+  "terrain": {
+    "_doc": "Level ground letters. priority: higher terrain wins a shared corner (spreads half a cell). buildable: can a building stand on a cell whose 4 corners are all buildable. road: cells of this terrain are road (builders and workers use them). roadable: the road tools may pave this cell.",
+    "g": {
+      "name": "grass",
+      "priority": 0,
+      "buildable": true,
+      "roadable": true
+    },
+    "d": {
+      "name": "dirt",
+      "priority": 1,
+      "buildable": true,
+      "road": true,
+      "roadable": true
+    },
+    "c": {
+      "name": "cobble",
+      "priority": 2,
+      "buildable": true,
+      "road": true,
+      "roadable": true
+    },
+    "f": {
+      "name": "field",
+      "priority": 1,
+      "buildable": true
+    },
+    "s": {
+      "name": "sand",
+      "priority": 1,
+      "buildable": true,
+      "roadable": true
+    },
+    "w": {
+      "name": "water",
+      "priority": 3,
+      "buildable": false
+    }
+  },
+  "nature": {
+    "_doc": "Level nature letters -> building id (kind node or scenery) placed on that cell.",
+    "T": "oak",
+    "P": "pine",
+    "B": "birch",
+    "A": "apple_tree",
+    "O": "boulder",
+    "R": "rocks",
+    "b": "bush",
+    "h": "flower_bush",
+    "f": "flowers",
+    "t": "grass_tufts",
+    "L": "fallen_log"
+  },
+  "tokens": {
+    "_doc": "Colours of the little worker markers (no character art needed). Keys are building ids or 'builder'.",
+    "builder": "#f29a3b",
+    "woodcutter": "#9a6233",
+    "quarry": "#9aa3ad",
+    "farm": "#7bc95a",
+    "market": "#e2574c",
+    "hauler": "#d8c48a"
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "id": "christmas-village",
+  "name": "하얀이의 눈꽃 마을",
+  "sandbox": true,
+  "brief": "하얀이와 친구들의 크리스마스 마을을 키워 보세요!",
+  "size": [
+    18,
+    16
+  ],
+  "ground": [
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggccccccccccccggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg"
+  ],
+  "nature": [
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    "..................",
+    ".................."
+  ],
+  "objects": [
+    {
+      "type": "hall",
+      "x": 7,
+      "y": 5
+    },
+    {
+      "type": "cottage",
+      "x": 4,
+      "y": 6
+    },
+    {
+      "type": "market",
+      "x": 12,
+      "y": 7
+    },
+    {
+      "type": "flowerbed",
+      "x": 9,
+      "y": 9
+    },
+    {
+      "type": "bench",
+      "x": 6,
+      "y": 9
+    }
+  ],
+  "tools": [
+    "road",
+    "paved",
+    "fence",
+    "gate",
+    "hall",
+    "cottage",
+    "townhouse",
+    "woodcutter",
+    "quarry",
+    "farm",
+    "granary",
+    "log_pile",
+    "stone_pile",
+    "well",
+    "market",
+    "bench",
+    "lantern",
+    "flowerbed",
+    "signpost"
+  ],
+  "start": {
+    "wood": 400,
+    "stone": 300,
+    "gold": 500,
+    "food": 200
+  },
+  "goals": [],
+  "stars": [
+    0,
+    0
+  ],
+  "tips": [
+    "도로를 연결하고 집과 상점을 지어 마을을 성장시키세요."
+  ]
+}

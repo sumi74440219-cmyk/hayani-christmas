@@ -1,0 +1,51 @@
+{
+  "id": "new-home",
+  "name": "A New Home",
+  "brief": "Settlers have arrived in an empty meadow. Found the village: place the town hall, link two cottages to it with a road, and let people move in.",
+  "size": [18, 14],
+  "ground": [
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg",
+    "gggggggggggggggggg"
+  ],
+  "nature": [
+    "TP.PTP......T.BBBB",
+    "TPTTT.PB.BTP.P..TT",
+    "TT.....PP..B..T.PP",
+    ".T....b...........",
+    "....h.............",
+    ".PB...............",
+    ".TT...............",
+    "PTT.b.............",
+    "P.T...............",
+    "T.................",
+    "..T...........hP.B",
+    ".TT...........B.P.",
+    "..T.....b...b.PTTP",
+    "B.............T.P."
+  ],
+  "objects": [],
+  "tools": ["road", "hall", "cottage"],
+  "start": {"wood": 100, "stone": 25, "gold": 30, "food": 40},
+  "goals": [
+    {"type": "built", "building": "hall", "count": 1},
+    {"type": "population", "count": 12}
+  ],
+  "stars": [270, 450],
+  "tips": [
+    "Pick the town hall and tap an open spot. Builders need about 30 s to put it up, in 3 stages.",
+    "Drag a dirt road from the hall\u2019s edge. A building is only built and lived in when a road touches it and leads back to the hall.",
+    "People move into a finished cottage while there is food and they are happy enough."
+  ]
+}
